@@ -1,5 +1,7 @@
 # House Sales - Practical Exam by DataCamp
 
+[![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=Jupyter)](workspace/notebook.ipynb)
+
 ## Project Overview
 
 This project is a practical exam from DataCamp focused on predicting house sale prices for RealAgents, a real estate company. The goal is to optimize listing prices by predicting sale prices based on house characteristics, which helps decrease the time to sale.
@@ -63,7 +65,6 @@ Fit a more sophisticated model (Gradient Boosting Regressor) with feature engine
 ├── README.md                 # Project documentation
 ├── requirements.txt         # Python dependencies
 ├── .gitignore               # Git ignore file
-├── SETUP_GIT.md            # Git setup instructions
 └── workspace/
     ├── notebook.ipynb       # Jupyter notebook with all tasks
     ├── house_sales_analysis.py  # Python script version of all tasks
