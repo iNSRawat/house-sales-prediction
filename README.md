@@ -61,12 +61,15 @@ Fit a more sophisticated model (Gradient Boosting Regressor) with feature engine
 ```
 .
 ├── README.md                 # Project documentation
-├── workspace/
-│   ├── notebook.ipynb       # Jupyter notebook with all tasks
-│   ├── house_sales.csv      # Original dataset
-│   ├── train.csv            # Training dataset
-│   └── validation.csv       # Validation dataset
-└── .gitignore               # Git ignore file
+├── requirements.txt         # Python dependencies
+├── .gitignore               # Git ignore file
+├── SETUP_GIT.md            # Git setup instructions
+└── workspace/
+    ├── notebook.ipynb       # Jupyter notebook with all tasks
+    ├── house_sales_analysis.py  # Python script version of all tasks
+    ├── house_sales.csv      # Original dataset
+    ├── train.csv            # Training dataset
+    └── validation.csv       # Validation dataset
 ```
 
 ## Technologies Used
@@ -87,7 +90,9 @@ Fit a more sophisticated model (Gradient Boosting Regressor) with feature engine
 pip install pandas numpy scikit-learn jupyter
 ```
 
-### Running the Notebook
+### Running the Code
+
+#### Option 1: Using Jupyter Notebook
 
 1. Navigate to the workspace directory:
 ```bash
@@ -100,6 +105,20 @@ jupyter notebook
 ```
 
 3. Open `notebook.ipynb` and run all cells
+
+#### Option 2: Using Python Script
+
+1. Navigate to the workspace directory:
+```bash
+cd workspace
+```
+
+2. Run the Python script:
+```bash
+python house_sales_analysis.py
+```
+
+The script will execute all tasks sequentially and display the results.
 
 ## Model Performance
 
